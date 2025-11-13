@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+#Distirbution / packaging
+build/
+develop-aggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# SQLite database (if using)
+db.sqlite3
+
+#Django stuff
+*.log
+staticfiles/
+
+venv/
+.env/
+.envrc
+
+media/
+
+pip-wheel-metadata/
+
+.idea/
+
+.DS_Store
